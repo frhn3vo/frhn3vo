@@ -22,6 +22,8 @@ It looks like a game menu on an old CRT screen.
 - assets/divider.svg
 - assets/now-building-card.svg
 - assets/toolkit.svg
+- assets/gamedevrush.png (screenshot, copied from the portfolio website)
+- assets/space-shooter.svg (contributions shooter, recoloured)
 
 ## The six parts (build in this order)
 1. Banner: big picture with name and one line.
@@ -29,12 +31,15 @@ It looks like a game menu on an old CRT screen.
 3. About me: short story and three bullet points.
 4. Now building: one card with 3 save slots (one per current project).
 5. Toolkit: one picture of the tools.
-6. Contributions snake: GitHub Action that makes a snake picture.
+6. Contributions: space-shooter picture (replaced the snake in v0.13.0).
 
 ## Recruiter update (from v0.8.0)
 - Banner shows role and "open to work". CV button replaces WhatsApp. About me leads with the job goal.
 - Quest log: work experience and education in plain text (v0.11.0).
-- To do: Hall of fame (featured projects), then reorder sections.
+- Hall of fame: GameDevRush screenshot plus a 5-project table (v0.12.0).
+- Order: About, Hall of fame, Quest log, Now building, Toolkit, Contributions (proof before history).
+- Plain-text "Also:" skills line under the toolkit, so skills are searchable.
+- To do: Enomatrix job title (website says "IoT dashboard developer" in one place).
 
 ## Placeholders
 Still to fill:
@@ -42,6 +47,7 @@ Still to fill:
 - YOUR_EMAIL_HERE
 - YOUR_CV_LINK_HERE (CV button)
 - YOUR_LOCATION_HERE (About me)
+- YOUR_GAMEDEVRUSH_LINK_HERE, YOUR_WORKSTATION_LINK_HERE, YOUR_TRAFFIC_CHAOS_LINK_HERE, YOUR_FISHING_COMPANY_LINK_HERE, YOUR_LEMON_KNIGHT_LINK_HERE (Hall of fame)
 - YOUR_PROJECT_LINK_HERE (whole Now building card links here)
 - YOUR_PROJECT_1_DESCRIPTION_HERE to YOUR_PROJECT_3_DESCRIPTION_HERE (card)
 
@@ -61,10 +67,9 @@ Filled:
 ## Notes
 - WhatsApp button removed in v0.9.0 (recruiters rarely use it; it showed the phone number).
 - Contact buttons are shields.io badges (no local file). Shields picks the text colour, so buttons are green with dark text.
-- Snake: `.github/workflows/snake.yml` (Platane/snk) runs daily or by hand and pushes `snake.svg` to the `output` branch. The Action finds the username itself; the README link uses `frhn3vo` (filled in v0.6.1). Run it once by hand after the first push.
 - Card progress bars are hand-set (50% for now): green rect width = blocks x 15.
 - Check spelling: "Plinkonometery" (or "Plinkonometry"?).
-- Snake cells are greys (#2B2B2B to #D9D9D9); only the snake is green.
+- Space shooter (v0.13.0): a downloaded snapshot, recoloured (cells #2B2B2B to #D9D9D9; jet grey; bullets, flashes, cockpit and flame #39FF14; sharp corners). It does NOT update: regenerate every few months and recolour again. Snake Action removed.
 
 ## Parked ideas
 - (none yet)

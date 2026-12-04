@@ -2,6 +2,8 @@
 
 | Version | Date | Note |
 |---|---|---|
+| v0.13.0 | 2026-12-04 | Swapped the snake for a recoloured space-shooter contributions picture; removed the snake Action. |
+| v0.12.0 | 2026-12-04 | README revamp: Hall of fame with GameDevRush screenshot, proof-first order, searchable skills line. |
 | v0.11.0 | 2026-12-04 | Added Quest log with work experience and education. |
 | v0.10.0 | 2026-12-04 | About me now leads with the role, job goal and three strengths. |
 | v0.9.0 | 2026-12-04 | Replaced the WhatsApp button with a CV button. |
