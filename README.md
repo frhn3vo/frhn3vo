@@ -10,6 +10,6 @@
 
 <a><img src="assets/high-scores.svg" width="100%" alt="High scores: 1st Farhan, live stats below. 2nd IoT dashboard, Modbus live data clear. 3rd door end-of-line tester, QA system clear."></a>
 
-<a><img src="https://raw.githubusercontent.com/frhn3vo/frhn3vo/output/contribution-shooter.svg" width="100%" alt="Contributions shooter: a pixel ship shoots my busiest days on my contribution grid, with my past-year total, current streak and best streak. Updated daily."></a>
+<a><img src="https://raw.githubusercontent.com/frhn3vo/frhn3vo/refs/heads/output/contribution-shooter.svg" width="100%" alt="Contributions shooter: a pixel ship shoots my busiest days on my contribution grid, with my past-year total, current streak and best streak. Updated daily."></a>
 
 <a><img src="assets/continue-screen.svg" width="100%" alt="Game over? Continue countdown. Credit 00."></a>
