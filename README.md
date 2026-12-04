@@ -1,5 +1,5 @@
 <!-- Full SVG profile: each screen has its own title bar, so no Markdown headings -->
-<a><img src="assets/player-select.svg" width="100%" alt="Player select: Muhammad Farhan, software and game developer: games, web and industrial IoT. Status: open to work. Builds industry software, game systems, and works from hardware to web to games."></a>
+<a><img src="assets/player-select.svg" width="100%" alt="Player select: Muhammad Farhan, jack of all trades: software dev, web dev, electrical engineer and game dev. Base: Planet Pixel, Sector 7. Status: exploring new things. I love exploring new things, and they all connect like a giant web. Perks: hardware to software to web to games, one connected web; start first, figure it out on the way; ship, then sharpen, version by version. Quote: Jack of all trades, master of fun."></a>
 
 <a><img src="assets/stage-select.svg" width="100%" alt="Stage select, now building three Love2D games: Plinkonometry, a Plinko idle game; Fish N Clicks, an idle clicker fishing game; Dino Nuggies Defenders, a tower defence game. Each is 50% done."></a>
 
