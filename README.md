@@ -63,4 +63,4 @@
 
 <a><img src="https://streak-stats.demolab.com/?user=frhn3vo&background=0D0D0D&border=2B2B2B&stroke=2B2B2B&border_radius=0&ring=39FF14&fire=39FF14&currStreakNum=39FF14&sideNums=D9D9D9&currStreakLabel=D9D9D9&sideLabels=D9D9D9&dates=D9D9D9" width="100%" alt="GitHub streak stats: total contributions, current streak and longest streak"></a>
 
-<a><img src="assets/continue-screen.svg" width="100%" alt="Game over? Continue countdown. Insert coin to continue. Credit 00."></a>
+<a><img src="assets/continue-screen.svg" width="100%" alt="Game over? Continue countdown. Credit 00."></a>
