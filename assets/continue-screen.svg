@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180" role="img" aria-labelledby="continue-title">
+<title id="continue-title">Game over? Continue countdown. Insert coin to continue. Credit 00.</title>
+<defs><pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#2B2B2B" opacity="0.35"/></pattern></defs>
+<rect width="800" height="180" fill="#0D0D0D"/>
+<rect x="2" y="2" width="796" height="176" fill="none" stroke="#2B2B2B" stroke-width="4"/>
+<rect x="4" y="4" width="792" height="32" fill="#2B2B2B"/>
+<text x="32" y="25" font-family="monospace" font-size="14" letter-spacing="2" fill="#D9D9D9">[ GAME OVER? ]</text>
+<text x="768" y="25" font-family="monospace" font-size="14" letter-spacing="2" fill="#39FF14" text-anchor="end">CREDIT 00</text>
+<text x="32" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#D9D9D9" opacity="1">CONTINUE?</text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="1">9<animate attributeName="opacity" calcMode="discrete" values="1;0;0;0;0;0;0;0;0;0" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="0">8<animate attributeName="opacity" calcMode="discrete" values="0;1;0;0;0;0;0;0;0;0" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="0">7<animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0;0;0;0;0;0" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="0">6<animate attributeName="opacity" calcMode="discrete" values="0;0;0;1;0;0;0;0;0;0" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="0">5<animate attributeName="opacity" calcMode="discrete" values="0;0;0;0;1;0;0;0;0;0" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="0">4<animate attributeName="opacity" calcMode="discrete" values="0;0;0;0;0;1;0;0;0;0" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="0">3<animate attributeName="opacity" calcMode="discrete" values="0;0;0;0;0;0;1;0;0;0" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="0">2<animate attributeName="opacity" calcMode="discrete" values="0;0;0;0;0;0;0;1;0;0" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="0">1<animate attributeName="opacity" calcMode="discrete" values="0;0;0;0;0;0;0;0;1;0" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="290" y="92" font-family="monospace" font-size="40" font-weight="bold" fill="#39FF14" opacity="0">0<animate attributeName="opacity" calcMode="discrete" values="0;0;0;0;0;0;0;0;0;1" keyTimes="0.0;0.1;0.2;0.3;0.4;0.5;0.6;0.7;0.8;0.9" dur="10s" repeatCount="indefinite"/></text>
+<text x="32" y="146" font-family="monospace" font-size="20" letter-spacing="2" fill="#39FF14">INSERT COIN TO CONTINUE<animate attributeName="opacity" values="1;1;0.15;0.15" keyTimes="0;0.6;0.6;1" dur="1.2s" repeatCount="indefinite"/></text>
+<rect width="800" height="180" fill="url(#scanlines)"/>
+</svg>
