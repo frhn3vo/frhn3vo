@@ -2,6 +2,10 @@
 
 | Version | Date | Note |
 |---|---|---|
+| v0.11.0 | 2026-12-04 | Added Quest log with work experience and education. |
+| v0.10.0 | 2026-12-04 | About me now leads with the role, job goal and three strengths. |
+| v0.9.0 | 2026-12-04 | Replaced the WhatsApp button with a CV button. |
+| v0.8.0 | 2026-12-04 | Banner now shows role and "open to work" status for recruiters. |
 | v0.7.1 | 2026-12-04 | Added .gitignore so Claude Code files stay private. |
 | v0.7.0 | 2026-12-04 | Filled name, About me, 3 project save slots and toolkit from the CV. |
 | v0.6.1 | 2026-12-04 | Put the real username in the snake link to fix the 404. |

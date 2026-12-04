@@ -25,17 +25,23 @@ It looks like a game menu on an old CRT screen.
 
 ## The six parts (build in this order)
 1. Banner: big picture with name and one line.
-2. Contact buttons: LinkedIn, Email, WhatsApp.
+2. Contact buttons: LinkedIn, Email, CV.
 3. About me: short story and three bullet points.
 4. Now building: one card with 3 save slots (one per current project).
 5. Toolkit: one picture of the tools.
 6. Contributions snake: GitHub Action that makes a snake picture.
 
+## Recruiter update (from v0.8.0)
+- Banner shows role and "open to work". CV button replaces WhatsApp. About me leads with the job goal.
+- Quest log: work experience and education in plain text (v0.11.0).
+- To do: Hall of fame (featured projects), then reorder sections.
+
 ## Placeholders
 Still to fill:
 - YOUR_LINKEDIN_URL_HERE
 - YOUR_EMAIL_HERE
-- YOUR_WHATSAPP_LINK_HERE
+- YOUR_CV_LINK_HERE (CV button)
+- YOUR_LOCATION_HERE (About me)
 - YOUR_PROJECT_LINK_HERE (whole Now building card links here)
 - YOUR_PROJECT_1_DESCRIPTION_HERE to YOUR_PROJECT_3_DESCRIPTION_HERE (card)
 
@@ -53,7 +59,7 @@ Filled:
 - [x] Step 6: Contributions snake
 
 ## Notes
-- WhatsApp link shows the phone number in public. Decide before going live.
+- WhatsApp button removed in v0.9.0 (recruiters rarely use it; it showed the phone number).
 - Contact buttons are shields.io badges (no local file). Shields picks the text colour, so buttons are green with dark text.
 - Snake: `.github/workflows/snake.yml` (Platane/snk) runs daily or by hand and pushes `snake.svg` to the `output` branch. The Action finds the username itself; the README link uses `frhn3vo` (filled in v0.6.1). Run it once by hand after the first push.
 - Card progress bars are hand-set (50% for now): green rect width = blocks x 15.
