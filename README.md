@@ -27,4 +27,4 @@ YOUR_SHORT_STORY_HERE. Two or three short sentences about who you are and what y
 
 ### &gt; CONTRIBUTIONS
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME_HERE/YOUR_GITHUB_USERNAME_HERE/output/snake.svg" width="100%" alt="Snake eating my GitHub contributions grid">
+<img src="https://raw.githubusercontent.com/frhn3vo/frhn3vo/output/snake.svg" width="100%" alt="Snake eating my GitHub contributions grid">

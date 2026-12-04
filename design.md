@@ -55,7 +55,7 @@ It looks like a game menu on an old CRT screen.
 ## Notes
 - WhatsApp link shows the phone number in public. Decide before going live.
 - Contact buttons are shields.io badges (no local file). Shields picks the text colour, so buttons are green with dark text.
-- Snake: `.github/workflows/snake.yml` (Platane/snk) runs daily or by hand and pushes `snake.svg` to the `output` branch. The Action finds the username itself; only the README link needs `YOUR_GITHUB_USERNAME_HERE` replaced. Run it once by hand after the first push.
+- Snake: `.github/workflows/snake.yml` (Platane/snk) runs daily or by hand and pushes `snake.svg` to the `output` branch. The Action finds the username itself; the README link uses `frhn3vo` (filled in v0.6.1). Run it once by hand after the first push.
 - Snake cells are greys (#2B2B2B to #D9D9D9); only the snake is green.
 
 ## Parked ideas
