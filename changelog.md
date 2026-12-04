@@ -1,0 +1,11 @@
+# Changelog
+
+| Version | Date | Note |
+|---|---|---|
+| v0.6.0 | 2026-12-04 | Added the contributions snake Action and its README section. |
+| v0.5.0 | 2026-12-04 | Added the Toolkit inventory grid with 8 placeholder slots. |
+| v0.4.0 | 2026-12-04 | Added About me section and the Now building card. |
+| v0.3.0 | 2026-12-04 | Added LinkedIn, Email and WhatsApp buttons as menu options 1 to 3. |
+| v0.2.0 | 2026-12-04 | Added the CRT banner and put it in the README. |
+| v0.1.1 | 2026-12-04 | Added changelog.md and design.md. |
+| v0.1.0 | 2026-12-04 | Start: profile repo made with the default README. |

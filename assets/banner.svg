@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-labelledby="banner-title">
+  <title id="banner-title">YOUR_DISPLAY_NAME_HERE: Press start to view profile</title>
+  <defs>
+    <!-- Faint CRT scanlines: one dark line every 4px -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#2B2B2B" opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Screen background -->
+  <rect width="800" height="200" fill="#0D0D0D"/>
+
+  <!-- Pixel border: outer frame and inner frame, sharp corners -->
+  <rect x="4" y="4" width="792" height="192" fill="none" stroke="#2B2B2B" stroke-width="8"/>
+  <rect x="16" y="16" width="768" height="168" fill="none" stroke="#2B2B2B" stroke-width="2"/>
+
+  <!-- Pixel corner blocks -->
+  <g fill="#2B2B2B">
+    <rect x="20" y="20" width="8" height="8"/>
+    <rect x="772" y="20" width="8" height="8"/>
+    <rect x="20" y="172" width="8" height="8"/>
+    <rect x="772" y="172" width="8" height="8"/>
+  </g>
+
+  <g font-family="monospace" fill="#D9D9D9">
+    <!-- Small header label -->
+    <text x="44" y="48" font-size="14" letter-spacing="2" opacity="0.7">PLAYER 1 // PROFILE.EXE</text>
+
+    <!-- Display name -->
+    <text x="44" y="112" font-size="44" font-weight="bold">YOUR_DISPLAY_NAME_HERE</text>
+
+    <!-- Tagline with green prompt -->
+    <text x="44" y="152" font-size="18" letter-spacing="1"><tspan fill="#39FF14">&gt;</tspan> PRESS START TO VIEW PROFILE <!-- Blinking block cursor: a tspan, so it follows the text on any monospace font --><tspan fill="#39FF14">█<animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+  </g>
+
+  <!-- Scanlines on top of everything -->
+  <rect width="800" height="200" fill="url(#scanlines)"/>
+</svg>
