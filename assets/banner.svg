@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-labelledby="banner-title">
-  <title id="banner-title">YOUR_DISPLAY_NAME_HERE: Press start to view profile</title>
+  <title id="banner-title">MUHAMMAD FARHAN: Press start to view profile</title>
   <defs>
     <!-- Faint CRT scanlines: one dark line every 4px -->
     <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
@@ -27,7 +27,7 @@
     <text x="44" y="48" font-size="14" letter-spacing="2" opacity="0.7">PLAYER 1 // PROFILE.EXE</text>
 
     <!-- Display name -->
-    <text x="44" y="112" font-size="44" font-weight="bold">YOUR_DISPLAY_NAME_HERE</text>
+    <text x="44" y="112" font-size="44" font-weight="bold">MUHAMMAD FARHAN</text>
 
     <!-- Tagline with green prompt -->
     <text x="44" y="152" font-size="18" letter-spacing="1"><tspan fill="#39FF14">&gt;</tspan> PRESS START TO VIEW PROFILE <!-- Blinking block cursor: a tspan, so it follows the text on any monospace font --><tspan fill="#39FF14">█<animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></tspan></text>

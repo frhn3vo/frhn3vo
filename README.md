@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="YOUR_DISPLAY_NAME_HERE: Press start to view profile">
+  <img src="assets/banner.svg" width="100%" alt="MUHAMMAD FARHAN: Press start to view profile">
 </p>
 
 <!-- Contact buttons: game menu options 1 to 3 -->
@@ -11,19 +11,19 @@
 
 ### &gt; ABOUT_ME
 
-YOUR_SHORT_STORY_HERE. Two or three short sentences about who you are and what you like to build.
+I build software for factory floors, the web and games. Game Technology student at UTeM, with real industry work behind me.
 
-- YOUR_FIRST_POINT_HERE
-- YOUR_SECOND_POINT_HERE
-- YOUR_THIRD_POINT_HERE
+- 🏭 Built a live Node-RED factory dashboard (Modbus) and a Porsche end-of-line tester at Enomatrix.
+- 🎮 Made GameDevRush in Unity, with NPCs that use state machines, behaviour trees and pathfinding.
+- 🛠️ Built my own C++/Raylib toolkit: sprite, animation and level editors.
 
 ### &gt; NOW_BUILDING
 
-<a href="YOUR_PROJECT_LINK_HERE"><img src="assets/now-building-card.svg" width="100%" alt="Now building: YOUR_PROJECT_NAME_HERE"></a>
+<a href="YOUR_PROJECT_LINK_HERE"><img src="assets/now-building-card.svg" width="100%" alt="Now building: Plinkonometery, Fish n Clicks, Dino Nuggies Defenders"></a>
 
 ### &gt; TOOLKIT
 
-<img src="assets/toolkit.svg" width="100%" alt="Toolkit: YOUR_TOOL_1_HERE, YOUR_TOOL_2_HERE, YOUR_TOOL_3_HERE, YOUR_TOOL_4_HERE, YOUR_TOOL_5_HERE, YOUR_TOOL_6_HERE, YOUR_TOOL_7_HERE, YOUR_TOOL_8_HERE">
+<img src="assets/toolkit.svg" width="100%" alt="Toolkit: Unity, C#, C++, Godot, Node-RED, JavaScript, Python, Blender">
 
 ### &gt; CONTRIBUTIONS
 

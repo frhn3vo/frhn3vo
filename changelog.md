@@ -2,6 +2,7 @@
 
 | Version | Date | Note |
 |---|---|---|
+| v0.7.0 | 2026-12-04 | Filled name, About me, 3 project save slots and toolkit from the CV. |
 | v0.6.1 | 2026-12-04 | Put the real username in the snake link to fix the 404. |
 | v0.6.0 | 2026-12-04 | Added the contributions snake Action and its README section. |
 | v0.5.0 | 2026-12-04 | Added the Toolkit inventory grid with 8 placeholder slots. |

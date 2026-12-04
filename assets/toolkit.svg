@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="200" viewBox="0 0 800 200" role="img" aria-labelledby="toolkit-title">
-  <title id="toolkit-title">Toolkit: YOUR_TOOL_1_HERE to YOUR_TOOL_8_HERE</title>
+  <title id="toolkit-title">Toolkit: Unity, C#, C++, Godot, Node-RED, JavaScript, Python, Blender</title>
   <defs>
     <!-- One inventory slot: frame plus a pixel icon block -->
     <g id="slot">
@@ -34,14 +34,14 @@
 
     <!-- Tool names: label sits right of each icon block -->
     <g font-size="13">
-      <text x="73" y="87">YOUR_TOOL_1_HERE</text>
-      <text x="263" y="87">YOUR_TOOL_2_HERE</text>
-      <text x="453" y="87">YOUR_TOOL_3_HERE</text>
-      <text x="643" y="87">YOUR_TOOL_4_HERE</text>
-      <text x="73" y="157">YOUR_TOOL_5_HERE</text>
-      <text x="263" y="157">YOUR_TOOL_6_HERE</text>
-      <text x="453" y="157">YOUR_TOOL_7_HERE</text>
-      <text x="643" y="157">YOUR_TOOL_8_HERE</text>
+      <text x="73" y="87">Unity</text>
+      <text x="263" y="87">C#</text>
+      <text x="453" y="87">C++</text>
+      <text x="643" y="87">Godot</text>
+      <text x="73" y="157">Node-RED</text>
+      <text x="263" y="157">JavaScript</text>
+      <text x="453" y="157">Python</text>
+      <text x="643" y="157">Blender</text>
     </g>
   </g>
 </svg>
