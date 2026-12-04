@@ -3,7 +3,7 @@
 
 <a><img src="assets/stage-select.svg?v=8461cce6" width="100%" alt="Stage select, now building three Love2D games: Plinkonometry, a Plinko idle game; Fish N Clicks, an idle clicker fishing game; Dino Nuggies Defenders, a tower defence game. Each is 50% done."></a>
 
-<a><img src="assets/skill-tree.svg?v=160b3f1b" width="100%" alt="Skill tree map, branching from my pixel arcade cabinet. Languages: C++, C#, C, Lua, Python, JavaScript, PHP, HTML and CSS, Xojo. Games and graphics: Raylib, OpenGL, Three.js, NPC AI, pathfinding. Web and data: Laravel, Node.js, MySQL. Hardware and IoT: Arduino, ESP32, Modbus PLC, PCB design."></a>
+<a><img src="assets/skill-tree.svg?v=616aec57" width="100%" alt="Skill tree map, branching from my pixel arcade cabinet. Languages: C++, C#, C, Lua, Python, JavaScript, PHP, HTML and CSS, Xojo. Games and graphics: Raylib, OpenGL, Three.js, NPC AI, pathfinding. Web and data: Laravel, Node.js, MySQL. Hardware and IoT: Arduino, ESP32, Modbus PLC, PCB design. A green pulse runs out from the cabinet and unlocks the skills one by one, counting up to 21 of 21, then shows All unlocked and starts again."></a>
 
 <a><img src="assets/inventory.svg?v=0f7b9ddb" width="100%" alt="Inventory of pixel item slots, each with a type icon. The apps and engines I use: Unity, Godot, Love2D and GDevelop (engines), Blender (3D art), Aseprite (pixel art), Affinity Photo (image), DaVinci Resolve (video), OBS Studio (recording), VS Code (editor), Visual Studio (IDE), Claude Code (AI coding), Node-RED (IoT flows), XAMPP (local server), AutoCAD (CAD), Proteus (PCB). A green frame browses the items one by one in random order."></a>
 
