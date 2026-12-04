@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="288" viewBox="0 0 800 288" role="img" aria-labelledby="inventory-title"><title id="inventory-title">Inventory, toolkit: UNITY (engine), C# (language), C++ (language), GODOT (engine), NODE-RED (iot flows), JAVASCRIPT (language), PYTHON (language), BLENDER (3d art). Item 01, Unity, used in GameDevRush.</title>
+<style>.blink{animation:blink 1s step-end infinite}@keyframes blink{50%{opacity:0}}.eye{animation:eye 4s step-end infinite}@keyframes eye{92%{opacity:0}96%{opacity:1}}.digit{opacity:0;animation:digit 10s step-end infinite}@keyframes digit{0%{opacity:1}10%{opacity:0}}.fill-in{animation:fill-in 0.15s step-end backwards}@keyframes fill-in{from{opacity:0}}@media (prefers-reduced-motion:reduce){.blink,.eye,.digit,.fill-in{animation:none}.first-digit{opacity:1}}</style><defs><pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#2B2B2B" opacity="0.35"/></pattern></defs>
+<rect width="800" height="288" fill="#0D0D0D"/>
+<rect x="2" y="2" width="796" height="284" fill="none" stroke="#2B2B2B" stroke-width="4"/>
+<rect x="4" y="4" width="792" height="32" fill="#2B2B2B"/>
+<text x="32" y="25" font-family="monospace" font-size="14" letter-spacing="2" fill="#D9D9D9">[ INVENTORY ]</text>
+<text x="768" y="25" font-family="monospace" font-size="14" letter-spacing="2" fill="#39FF14" text-anchor="end">ITEMS 8/8</text>
+<rect x="32" y="60" width="172" height="72" fill="#2B2B2B" stroke="#39FF14" stroke-width="3"/>
+<text x="44" y="80" font-family="monospace" font-size="12" font-weight="normal" fill="#39FF14" opacity="1">01</text>
+<text x="44" y="104" font-family="monospace" font-size="16" font-weight="bold" fill="#D9D9D9" opacity="1">UNITY</text>
+<text x="44" y="122" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.85">ENGINE</text>
+<rect x="220" y="60" width="172" height="72" fill="#2B2B2B"/>
+<text x="232" y="80" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.7">02</text>
+<text x="232" y="104" font-family="monospace" font-size="16" font-weight="bold" fill="#D9D9D9" opacity="1">C#</text>
+<text x="232" y="122" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.85">LANGUAGE</text>
+<rect x="408" y="60" width="172" height="72" fill="#2B2B2B"/>
+<text x="420" y="80" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.7">03</text>
+<text x="420" y="104" font-family="monospace" font-size="16" font-weight="bold" fill="#D9D9D9" opacity="1">C++</text>
+<text x="420" y="122" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.85">LANGUAGE</text>
+<rect x="596" y="60" width="172" height="72" fill="#2B2B2B"/>
+<text x="608" y="80" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.7">04</text>
+<text x="608" y="104" font-family="monospace" font-size="16" font-weight="bold" fill="#D9D9D9" opacity="1">GODOT</text>
+<text x="608" y="122" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.85">ENGINE</text>
+<rect x="32" y="148" width="172" height="72" fill="#2B2B2B"/>
+<text x="44" y="168" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.7">05</text>
+<text x="44" y="192" font-family="monospace" font-size="16" font-weight="bold" fill="#D9D9D9" opacity="1">NODE-RED</text>
+<text x="44" y="210" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.85">IOT FLOWS</text>
+<rect x="220" y="148" width="172" height="72" fill="#2B2B2B"/>
+<text x="232" y="168" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.7">06</text>
+<text x="232" y="192" font-family="monospace" font-size="16" font-weight="bold" fill="#D9D9D9" opacity="1">JAVASCRIPT</text>
+<text x="232" y="210" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.85">LANGUAGE</text>
+<rect x="408" y="148" width="172" height="72" fill="#2B2B2B"/>
+<text x="420" y="168" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.7">07</text>
+<text x="420" y="192" font-family="monospace" font-size="16" font-weight="bold" fill="#D9D9D9" opacity="1">PYTHON</text>
+<text x="420" y="210" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.85">LANGUAGE</text>
+<rect x="596" y="148" width="172" height="72" fill="#2B2B2B"/>
+<text x="608" y="168" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.7">08</text>
+<text x="608" y="192" font-family="monospace" font-size="16" font-weight="bold" fill="#D9D9D9" opacity="1">BLENDER</text>
+<text x="608" y="210" font-family="monospace" font-size="12" font-weight="normal" fill="#D9D9D9" opacity="0.85">3D ART</text>
+<text x="32" y="260" font-family="monospace" font-size="15" font-weight="normal" fill="#39FF14" opacity="1">&gt; ITEM 01: UNITY // ENGINE // USED IN GAMEDEVRUSH</text>
+<rect class="blink" x="442" y="247" width="9" height="15" fill="#39FF14"/>
+<rect width="800" height="288" fill="url(#scanlines)"/>
+</svg>

@@ -6,60 +6,19 @@
 
 ### ▶ STAGE SELECT
 
-```diff
- ╔════════════════════ STAGE SELECT ════════════════════╗
- ║  WORLD 1 // NOW BUILDING              3 STAGES OPEN  ║
- ║                                                      ║
- ║  > 1-1  PLINKONOMETERY                [ENGINE_HERE]  ║
- ║         YOUR_PROJECT_1_DESCRIPTION_HERE              ║
-+║         PWR [█ █ █ █ █ ░ ░ ░ ░ ░] 050%               ║
- ║                                                      ║
- ║    1-2  FISH N CLICKS                      [LOVE2D]  ║
- ║         YOUR_PROJECT_2_DESCRIPTION_HERE              ║
-+║         PWR [█ █ █ █ █ ░ ░ ░ ░ ░] 050%               ║
- ║                                                      ║
- ║    1-3  DINO NUGGIES DEFENDERS        [ENGINE_HERE]  ║
- ║         YOUR_PROJECT_3_DESCRIPTION_HERE              ║
-+║         PWR [█ █ █ █ █ ░ ░ ░ ░ ░] 050%               ║
- ║                                                      ║
- ╚══════════════════════════════════════════════════════╝
-```
+<a><img src="assets/stage-select.svg" width="100%" alt="Stage select, now building: Plinkonometery (ENGINE_HERE), Fish N Clicks (Love2D) and Dino Nuggies Defenders (ENGINE_HERE), each 50% done."></a>
 
 ▶ [Follow my work](YOUR_PROJECT_LINK_HERE)
 
 ### ▶ INVENTORY
 
-```diff
- ╔══════════════════════════════ INVENTORY ═══════════════════════════════╗
- ║  PLAYER 1 // ITEMS 8/8                                                 ║
- ║  ┌────────────────┬────────────────┬────────────────┬────────────────┐ ║
- ║  │>01 UNITY       │ 02 C#          │ 03 C++         │ 04 GODOT       │ ║
- ║  │    ENGINE      │    LANGUAGE    │    LANGUAGE    │    ENGINE      │ ║
- ║  ├────────────────┼────────────────┼────────────────┼────────────────┤ ║
- ║  │ 05 NODE-RED    │ 06 JAVASCRIPT  │ 07 PYTHON      │ 08 BLENDER     │ ║
- ║  │    IOT FLOWS   │    LANGUAGE    │    LANGUAGE    │    3D ART      │ ║
- ║  └────────────────┴────────────────┴────────────────┴────────────────┘ ║
- ║                                                                        ║
-+║  ITEM 01: UNITY // ENGINE // USED IN GAMEDEVRUSH                       ║
- ║                                                                        ║
- ╚════════════════════════════════════════════════════════════════════════╝
-```
+<a><img src="assets/inventory.svg" width="100%" alt="Inventory: Unity (engine), C# (language), C++ (language), Godot (engine), Node-RED (IoT flows), JavaScript (language), Python (language), Blender (3D art). Unity was used in GameDevRush."></a>
 
 **Also:** Raylib · OpenGL · Three.js · Love2D · Xojo · PHP and Laravel · Node.js · MySQL · C · Modbus PLC · Arduino · ESP32 · PCB design (Proteus) · DaVinci Resolve
 
 ### ▶ HIGH SCORES
 
-```diff
- ╔════════════════════ HIGH SCORES ═════════════════════╗
- ║                                                      ║
- ║  RANK   NAME                SCORE                    ║
- ║                                                      ║
-+║  1ST    FARHAN              LIVE STATS  v            ║
- ║  2ND    ENOMATRIX 2021      PORSCHE TESTER CLEAR     ║
- ║  3RD    UKM IR4.0 2022-23   MYHEALTH CLEAR           ║
- ║                                                      ║
- ╚══════════════════════════════════════════════════════╝
-```
+<a><img src="assets/high-scores.svg" width="100%" alt="High scores: 1st Farhan, live stats below. 2nd Enomatrix 2021, Porsche tester clear. 3rd UKM IR4.0 2022-23, myHealth clear."></a>
 
 <a><img src="https://streak-stats.demolab.com/?user=frhn3vo&background=0D0D0D&border=2B2B2B&stroke=2B2B2B&border_radius=0&ring=39FF14&fire=39FF14&currStreakNum=39FF14&sideNums=D9D9D9&currStreakLabel=D9D9D9&sideLabels=D9D9D9&dates=D9D9D9" width="100%" alt="GitHub streak stats: total contributions, current streak and longest streak"></a>
 
